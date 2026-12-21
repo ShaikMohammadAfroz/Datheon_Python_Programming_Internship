@@ -1,0 +1,3 @@
+Timestamp,Ticker,Security,Sector,Quantity,Buy_Price,Current_Price,Invested_Capital,Market_Value,Gain_Loss_Dollar,Gain_Loss_Percent
+2026-12-16 22:58:19,AAPL,Apple Inc.,Information Technology,10.0,180.0,324.81,1800.0,3248.05,1448.05,80.45
+2026-12-16 22:58:19,NVDA,Nvidia,Information Technology,5.0,100.0,119.72,500.0,598.62,98.62,19.73
